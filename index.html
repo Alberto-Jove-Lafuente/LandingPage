@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hazlo Fácil con Montse | Mates de ESO: que tu hij@ entienda de verdad</title>
-<meta name="description" content="Clases de Matemáticas de ESO (1º a 4º) con Montse. Descubre por qué tu hij@ se bloquea, haz el test de 2 minutos y reserva una videollamada sin coste ni compromiso.">
+<meta name="description" content="Clases de Matemáticas de ESO (1º a 4º) con Montse. Descubre por qué tu hij@ se bloquea, y reserva una videollamada sin coste ni compromiso.">
 <meta name="theme-color" content="#F3F7FB">
 <!-- TODO CONFIG: BORRADOR. Quitar esta línea al publicar la versión definitiva para que Google la indexe -->
 <meta name="robots" content="noindex, nofollow">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Hazlo Fácil con Montse | Mates de ESO">
-<meta property="og:description" content="Tu hij@ no necesita más horas de estudio: necesita entender las Mates con su propio método de aprendizaje.">
+<meta property="og:description" content="Tu hij@ no necesita más horas de estudio: necesita entender las matemáticas con su propio método de aprendizaje.">
 <meta property="og:url" content="https://hazlofacilconmontse.com/">
 <!-- TODO CONFIG: imagen para compartir (1200x630 recomendado) -->
 <meta property="og:image" content="https://hazlofacilconmontse.com/wp-content/uploads/2026/04/Subject.png">
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://hazlofacilconmontse.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Montserrat:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/styles.css?v=3">
+<link rel="stylesheet" href="assets/css/styles.css?v=164">
 
 <script type="application/ld+json">
 {
@@ -42,7 +42,6 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#cuestionario">Ir al test</a>
 
 <!-- =====================================================================
      CONFIGURACIÓN PENDIENTE (buscar "TODO CONFIG" en este archivo y en main.js)
@@ -56,241 +55,622 @@
      ===================================================================== -->
 
 <header class="navbar">
-  <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/01/5D9EDF58-0F0E-4C06-9C6A-8E1BF7234CE0-2-e1774637758247-1024x313.png" alt="Hazlo Fácil con Montse" width="157" height="48">
-  <a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a>
+  <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/01/5D9EDF58-0F0E-4C06-9C6A-8E1BF7234CE0-2-e1774637758247-1536x470.png" alt="Hazlo Fácil con Montse">
+  <a class="cta-btn" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Llamada gratuita</a>
 </header>
 
 <main>
-  <!-- HERO + CUESTIONARIO -->
+  <!-- HERO -->
   <section class="hero" aria-labelledby="titular">
+    <p class="hero-etiqueta">Escuela online de Matemáticas · 1º de la ESO hasta 1º de Bachillerato</p>
     <h1 class="titular" id="titular">
-      <span class="titular-linea">Tu hij@ <strong>NO NECESITA</strong> más horas de estudio, ni memorizar más ejercicios.</span>
-      <span class="titular-linea">Necesita <strong class="hl-naranja">ENTENDER</strong> las Mates con su propio <strong class="hl-resaltado hl-float">MÉTODO DE APRENDIZAJE</strong></span>
+      <span class="titular-linea">Tu hij@ <strong class="hl-naranja">SÍ VALE</strong> para las <strong class="hl-subrayado">mates</strong>, pero necesita entenderlas con su propio <strong class="hl-resaltado hl-float">MÉTODO DE APRENDIZAJE</strong></span>
     </h1>
+    <p class="hero-subtitulo">Si tu hij@ se atasca con las matemáticas, el Método 360º le ayuda a <strong>entender, ganar seguridad y crear su hábito de estudio</strong>, para que las vea como una aliada y tú dejes de hacer de profe cada tarde.</p>
 
     <!-- TODO CONFIG: sustituir este bloque por el vídeo real de Montse (iframe de YouTube/Vimeo/Wistia con loading="lazy" y title) -->
     <div class="video-wrap" role="img" aria-label="Espacio reservado para el vídeo de presentación de Montse">
       <div class="video-play" aria-hidden="true">▶</div>
     </div>
-    <p class="video-instruccion">Mira este vídeo hasta el final y después responde unas preguntas clave aquí abajo</p>
-
-    <div class="container-estrecho" id="cuestionario">
-      <div class="cuestionario-box" id="cuestionarioBox">
-        <span class="cuestionario-deco d1" aria-hidden="true">+</span>
-        <span class="cuestionario-deco d2" aria-hidden="true">x²</span>
-        <span class="cuestionario-deco d3" aria-hidden="true">√</span>
-        <span class="cuestionario-deco d4" aria-hidden="true">%</span>
-        <span class="cuestionario-deco d5" aria-hidden="true">π</span>
-        <span class="cuestionario-deco d6" aria-hidden="true">÷</span>
-        <span class="cuestionario-deco d7" aria-hidden="true">=</span>
-        <span class="cuestionario-deco d8" aria-hidden="true">×</span>
-
-        <form class="cuestionario-contenido" id="cuestionarioForm" novalidate>
-
-          <!-- Paso 1 -->
-          <fieldset class="cuestionario-step activo" data-paso="1" aria-labelledby="q1">
-            <legend class="sr-only">Pregunta 1 de 4. Elige una opción y pulsa Intro para continuar</legend>
-            <span class="cuestionario-paso" aria-hidden="true">Pregunta 1 de 4</span>
-            <h2 class="cuestionario-pregunta" id="q1" tabindex="-1">¿En qué curso de la ESO está tu hij@?</h2>
-            <div class="cuestionario-opciones">
-              <label class="cuestionario-opcion"><input type="radio" name="curso" value="1º ESO"><span>1º de la ESO</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="curso" value="2º ESO"><span>2º de la ESO</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="curso" value="3º ESO"><span>3º de la ESO</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="curso" value="4º ESO"><span>4º de la ESO</span></label>
-            </div>
-          </fieldset>
-
-          <!-- Paso 2 -->
-          <fieldset class="cuestionario-step" data-paso="2" aria-labelledby="q2" hidden>
-            <legend class="sr-only">Pregunta 2 de 4</legend>
-            <span class="cuestionario-paso" aria-hidden="true">Pregunta 2 de 4</span>
-            <h2 class="cuestionario-pregunta" id="q2" tabindex="-1"><label for="descripcion">Describe con detalle qué le está ocurriendo con las mates</label></h2>
-            <textarea class="cuestionario-textarea" id="descripcion" name="descripcion" placeholder="Escribe aquí tu respuesta…"></textarea>
-            <button type="button" class="cuestionario-continuar" data-continuar>Continuar</button>
-            <div class="cuestionario-nav"><button type="button" class="cuestionario-volver" data-volver>← Volver</button></div>
-          </fieldset>
-
-          <!-- Paso 3 -->
-          <fieldset class="cuestionario-step" data-paso="3" aria-labelledby="q3" hidden>
-            <legend class="sr-only">Pregunta 3 de 4. Elige una opción y pulsa Intro para continuar</legend>
-            <span class="cuestionario-paso" aria-hidden="true">Pregunta 3 de 4</span>
-            <h2 class="cuestionario-pregunta" id="q3" tabindex="-1">¿Qué habéis probado hasta ahora?</h2>
-            <div class="cuestionario-opciones">
-              <label class="cuestionario-opcion"><input type="radio" name="probado" value="Academias"><span>Academias</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="probado" value="Clases particulares"><span>Clases particulares</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="probado" value="Ayuda de la familia"><span>Ayuda de la familia</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="probado" value="Varias"><span>Varias</span></label>
-            </div>
-            <div class="cuestionario-nav"><button type="button" class="cuestionario-volver" data-volver>← Volver</button></div>
-          </fieldset>
-
-          <!-- Paso 4 -->
-          <fieldset class="cuestionario-step" data-paso="4" aria-labelledby="q4" hidden>
-            <legend class="sr-only">Pregunta 4 de 4. Elige una opción y pulsa Intro para continuar</legend>
-            <span class="cuestionario-paso" aria-hidden="true">Pregunta 4 de 4</span>
-            <h2 class="cuestionario-pregunta" id="q4" tabindex="-1">¿Qué buscáis actualmente?</h2>
-            <div class="cuestionario-opciones">
-              <label class="cuestionario-opcion"><input type="radio" name="busqueda" value="Solo busco informarme"><span>Solo busco informarme</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="busqueda" value="Actuar en las próximas semanas o meses"><span>Actuar en las próximas semanas o meses</span></label>
-              <label class="cuestionario-opcion"><input type="radio" name="busqueda" value="Actuar de forma inmediata y urgente"><span>Actuar de forma inmediata y urgente</span></label>
-            </div>
-            <div class="cuestionario-nav"><button type="button" class="cuestionario-volver" data-volver>← Volver</button></div>
-          </fieldset>
-
-          <!-- Cierre (texto fijado, no modificar) -->
-          <div class="cuestionario-step cuestionario-final" data-paso="5" hidden>
-            <h2 class="sr-only" tabindex="-1">Test completado</h2>
-            <p>¡Genial, ya está! 🙌 Con esto ya tenemos lo que necesitamos para conocer un poco mejor la situación de tu hij@. Ahora el siguiente paso es sencillo: nos vemos cara a cara por videollamada 📞 y lo hablamos con calma todos juntos.<br>Pd: no os olvidéis de que acuda nuestr@ protagonista (tu hij@) 😉</p>
-            <!-- TODO CONFIG: enlace real de Cal.com (formato https://cal.com/usuario/evento). Es el ÚNICO sitio donde se define. -->
-            <a class="cta-btn" id="btnReservar" href="https://cal.com/CAMBIAR-USUARIO/CAMBIAR-EVENTO" target="_blank" rel="noopener">Reservar llamada<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-            <div class="cuestionario-nav"><button type="button" class="cuestionario-volver" data-volver>← Volver</button></div>
-          </div>
-
-        </form>
-        <noscript><p>Para hacer el test necesitas activar JavaScript. Si prefieres, <a href="https://cal.com/CAMBIAR-USUARIO/CAMBIAR-EVENTO">reserva directamente tu llamada</a> (TODO CONFIG: mismo enlace de Cal.com).</p></noscript>
-        <p class="sr-only" id="cuestionarioEstado" role="status"></p>
+    <div class="hero-cta">
+      <a class="cta-btn cta-grande" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a>
+      <ul class="hero-checks">
+        <li>Gratis y sin compromiso</li>
+        <li>Con Montse</li>
+        <li>Por videollamada</li>
+      </ul>
+    </div>
+    <!-- Cifras facilitadas por la clienta (nov-2026): +100 alumnos acompañados, Método 360º en 4 pasos, 100% profesoras especializadas. -->
+    <ul class="hero-datos">
+      <li class="hero-dato"><strong>+100</strong><span>alumnos acompañados</span></li>
+      <li class="hero-dato"><strong>Método 360º</strong><span>en 4 pasos desde la base</span></li>
+      <li class="hero-dato"><strong>100%</strong><span>profesoras especializadas</span></li>
+    </ul>
+    <div class="cinta" role="region" aria-label="Lo que ofrece Montse">
+      <div class="cinta-pista">
+        <ul class="cinta-grupo"><li><span class="cinta-estrella" aria-hidden="true">★</span>Entender, no memorizar</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Buscamos exigencia y disciplina</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Más confianza, menos bloqueos</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Constancia y trabajo bien hecho</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Reconstruimos desde la base</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Sin atajos ni milagros: se aprende entendiendo y con práctica</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Un hábito de estudio que dura</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Rigor adaptado a cada alumn@</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Seguridad, autonomía y control</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Sin hacer de profe por las tardes</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Primera videollamada gratis y sin compromiso</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Matemáticas con su propio método</li></ul>
+        <ul class="cinta-grupo" aria-hidden="true"><li><span class="cinta-estrella" aria-hidden="true">★</span>Entender, no memorizar</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Buscamos exigencia y disciplina</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Más confianza, menos bloqueos</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Constancia y trabajo bien hecho</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Reconstruimos desde la base</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Sin atajos ni milagros: se aprende entendiendo y con práctica</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Un hábito de estudio que dura</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Rigor adaptado a cada alumn@</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Seguridad, autonomía y control</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Sin hacer de profe por las tardes</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Primera videollamada gratis y sin compromiso</li><li><span class="cinta-estrella" aria-hidden="true">★</span>Matemáticas con su propio método</li></ul>
       </div>
     </div>
   </section>
 
-  <!-- AGITACIÓN DEL DOLOR -->
-  <section class="section">
+  <!-- OPINIONES CON FILTROS (debajo de la portada). Capturas reales con nombres y fotos difuminados en la propia imagen -->
+  <section class="section opiniones" id="opiniones" aria-labelledby="opiniones-titulo">
     <div class="container">
-      <h2 class="section-title">Si esto te suena familiar, no estás sol@:</h2>
-      <ul class="pain-list">
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">😓</span><span>Dice que lo entiende en clase, pero en casa no sabe ni por dónde empezar.</span></li>
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">📚</span><span>Lleva horas delante de los libros y la nota no sube.</span></li>
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">😤</span><span>Se bloquea en el primer ejercicio y ya no quiere seguir intentándolo.</span></li>
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">🏷️</span><span>En el colegio dicen que "no se esfuerza", y tú sabes que no es solo eso.</span></li>
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">👨‍👩‍👧</span><span>Terminas sentad@ a su lado haciendo de profe sin serlo.</span></li>
-        <li class="pain-item"><span class="pain-emoji" aria-hidden="true">😔</span><span>Ya ha probado clases particulares o academias, y seguís igual.</span></li>
+      <p class="opiniones-sobre">Lo que cuentan las familias</p>
+      <h2 class="section-title" id="opiniones-titulo">Se acabó el <span class="titulo-destacado">«no valgo para las mates»</span></h2>
+      <p class="opiniones-sub">Esto es lo que nos escriben familias y alumnos. Abre una carpeta y pulsa en cualquier mensaje para leerlo en grande.</p>
+      <div class="carpetas" role="group" aria-label="Carpetas de mensajes">
+        <button type="button" class="carpeta carpeta-familias" data-filtro="familias" aria-pressed="true"><span class="carpeta-emoji" aria-hidden="true">👨‍👩‍👧</span><span class="carpeta-nombre">Familias</span></button>
+        <button type="button" class="carpeta carpeta-alumnos" data-filtro="alumnos" aria-pressed="false"><span class="carpeta-emoji" aria-hidden="true">🎓</span><span class="carpeta-nombre">Alumnos</span></button>
+        <button type="button" class="carpeta carpeta-notas" data-filtro="notas" aria-pressed="false"><span class="carpeta-emoji" aria-hidden="true">🏆</span><span class="carpeta-nombre">Notas</span></button>
+      </div>
+      <p class="sr-only" role="status" data-estado></p>
+      <div class="carrusel opiniones-carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Mensajes de familias">
+        <div class="carrusel-pista" tabindex="0">
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Gratitud</span>
+          <h3 class="opinion-titulo">Felices de habernos cruzado</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Felices de habernos cruzado">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-18.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Felices de habernos cruzado" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Emoción</span>
+          <h3 class="opinion-titulo">Nadie se lo había explicado así</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Nadie se lo había explicado así">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-10.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Nadie se lo había explicado así" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Seguridad</span>
+          <h3 class="opinion-titulo">Recuperando la seguridad</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Recuperando la seguridad">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-11.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Recuperando la seguridad" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Cariño</span>
+          <h3 class="opinion-titulo">La hace sentir fenomenal</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: La hace sentir fenomenal">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-09.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: La hace sentir fenomenal" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Gratitud</span>
+          <h3 class="opinion-titulo">¡Cómo no os encontramos antes!</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: «¡Cómo no os encontramos antes!»">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-14.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: «¡Cómo no os encontramos antes!»" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Participación</span>
+          <h3 class="opinion-titulo">De no levantar la mano a salir a la pizarra</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: De no levantar la mano a salir a la pizarra">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-17.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: De no levantar la mano a salir a la pizarra" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Autonomía</span>
+          <h3 class="opinion-titulo">Lo hizo sola y con ganas</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Lo hizo sola y con ganas">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-08.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Lo hizo sola y con ganas" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Autonomía</span>
+          <h3 class="opinion-titulo">Ha hecho los deberes él solo</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Ha hecho los deberes él solo">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-01.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Ha hecho los deberes él solo" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Hábito</span>
+          <h3 class="opinion-titulo">Lo hace sin que estén detrás</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Lo hace sin que estén detrás">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-00.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Lo hace sin que estén detrás" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Comprensión</span>
+          <h3 class="opinion-titulo">Lee y entiende los ejercicios</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Lee y entiende los ejercicios">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-02.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Lee y entiende los ejercicios" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Ilusión</span>
+          <h3 class="opinion-titulo">Ilusionada con las matemáticas</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Ilusionada con las matemáticas">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-03.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Ilusionada con las matemáticas" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Motivación</span>
+          <h3 class="opinion-titulo">Motivada, centrada y a gusto</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Motivada, centrada y a gusto">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-06.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Motivada, centrada y a gusto" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Ánimo</span>
+          <h3 class="opinion-titulo">Más animada y motivada</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Más animada y motivada">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-19.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Más animada y motivada" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Confianza</span>
+          <h3 class="opinion-titulo">Cambio de actitud y más confianza</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Cambio de actitud y más confianza">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-04.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Cambio de actitud y más confianza" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Progreso</span>
+          <h3 class="opinion-titulo">Motivado y mejorando</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Motivado y mejorando">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-15.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Motivado y mejorando" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Disfrute</span>
+          <h3 class="opinion-titulo">Me encantan las dos</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: «Me encantan las dos»">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-12.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: «Me encantan las dos»" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Superación</span>
+          <h3 class="opinion-titulo">Un 8,75 en el control</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8,75 en el control">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-16.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Un 8,75 en el control" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Notas</span>
+          <h3 class="opinion-titulo">Un 8,25 en enteros</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8,25 en enteros">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-13.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Un 8,25 en enteros" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Avance</span>
+          <h3 class="opinion-titulo">Cálculo: 6,75. ¡Vamos!</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Cálculo: 6,75. ¡Vamos!">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-05.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Cálculo: 6,75. ¡Vamos!" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Comprensión</span>
+          <h3 class="opinion-titulo">Ahora entiende el temario</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Ahora entiende el temario">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-07.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Ahora entiende el temario" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Futuro</span>
+          <h3 class="opinion-titulo">Elige ciencias</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Elige ciencias">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-21.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: Elige ciencias" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="familias">
+          <span class="opinion-etiqueta">Alegría</span>
+          <h3 class="opinion-titulo">La sorpresa de las notas</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: La sorpresa de las notas">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-familia-20.jpg" alt="Mensaje de WhatsApp de una familia, con nombres y fotos difuminados: La sorpresa de las notas" loading="lazy" decoding="async">
+          </button>
+        </figure>
+      
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Alegría</span>
+          <h3 class="opinion-titulo">Un 8 de cierre de trimestre</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8 de cierre de trimestre">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-00.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 8 de cierre de trimestre" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Superación</span>
+          <h3 class="opinion-titulo">Otro notición: un 8</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Otro notición: un 8">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-01.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Otro notición: un 8" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Logro</span>
+          <h3 class="opinion-titulo">Un 8,35</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Un 8,35">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-04.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 8,35" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Notas</span>
+          <h3 class="opinion-titulo">Un 8,72 en el examen</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8,72 en el examen">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-03.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 8,72 en el examen" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Avance</span>
+          <h3 class="opinion-titulo">Un 9 en el simulacro</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 9 en el simulacro">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-12.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 9 en el simulacro" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Orgullo</span>
+          <h3 class="opinion-titulo">Un 8 y muy contenta</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8 y muy contenta">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-13.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 8 y muy contenta" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Notas</span>
+          <h3 class="opinion-titulo">Un 8 en el examen</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Un 8 en el examen">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-10.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Un 8 en el examen" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Seguridad</span>
+          <h3 class="opinion-titulo">Segura, confiada y tranquila</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Segura, confiada y tranquila">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-06.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Segura, confiada y tranquila" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Comprensión</span>
+          <h3 class="opinion-titulo">Entiendo muchísimo este tema</h3>
+          <button type="button" class="opinion-captura alta" data-ampliar aria-label="Ver en grande: Entiendo muchísimo este tema">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-09.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Entiendo muchísimo este tema" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Descubrimiento</span>
+          <h3 class="opinion-titulo">¡Me había salido bien!</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: ¡Me había salido bien!">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-05.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: ¡Me había salido bien!" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Ilusión</span>
+          <h3 class="opinion-titulo">Me salió genial el global</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Me salió genial el global">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-02.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Me salió genial el global" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Satisfacción</span>
+          <h3 class="opinion-titulo">Salgo contenta del examen</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Salgo contenta del examen">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-08.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Salgo contenta del examen" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Confianza</span>
+          <h3 class="opinion-titulo">Me ha salido bastante bien</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Me ha salido bastante bien">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-07.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Me ha salido bastante bien" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion" data-cat="alumnos">
+          <span class="opinion-etiqueta">Gratitud</span>
+          <h3 class="opinion-titulo">Feliz de este curso contigo</h3>
+          <button type="button" class="opinion-captura" data-ampliar aria-label="Ver en grande: Feliz de este curso contigo">
+            <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/12/testimonio-alumno-11.jpg" alt="Mensaje de WhatsApp de un alumno o alumna, con nombres y fotos difuminados: Feliz de este curso contigo" loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">9,8</strong>
+          <p class="nota-texto">Cuando se entiende, el diez está muy cerca.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · cálculo</span>
+          <strong class="nota-cifra">6,75</strong>
+          <p class="nota-texto">Qué bonito es descubrir que sí puedes.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · cierre de trimestre</span>
+          <strong class="nota-cifra">8</strong>
+          <p class="nota-texto">Un trimestre que se cierra con la cabeza bien alta.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">5,4</strong>
+          <p class="nota-texto">Aprobar también es ganar confianza.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">9,1</strong>
+          <p class="nota-texto">Las mates ya no imponen tanto.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · problemas</span>
+          <strong class="nota-cifra">8,75</strong>
+          <p class="nota-texto">Del 8,25 a más: siempre se puede seguir creciendo.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">6,35</strong>
+          <p class="nota-texto">Cada paso firme cuenta.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · examen · 2º ESO</span>
+          <strong class="nota-cifra">8</strong>
+          <p class="nota-texto">El esfuerzo termina viéndose en el papel.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">7,9</strong>
+          <p class="nota-texto">El ocho está a un suspiro.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Simulacro de examen</span>
+          <strong class="nota-cifra">9</strong>
+          <p class="nota-texto">Practicar antes da seguridad después.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">5,2</strong>
+          <p class="nota-texto">Un aprobado abre la puerta a muchos más.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">8,4</strong>
+          <p class="nota-texto">La constancia da sus frutos.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · nociones</span>
+          <strong class="nota-cifra">7,50</strong>
+          <p class="nota-texto">Entender la base lo cambia todo.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · examen</span>
+          <strong class="nota-cifra">8</strong>
+          <p class="nota-texto">Feliz hoy y con ganas de más mañana.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">6,9</strong>
+          <p class="nota-texto">El notable ya asoma.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">8,75</strong>
+          <p class="nota-texto">Creer en ti también suma.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">7,25</strong>
+          <p class="nota-texto">Poco a poco se llega lejos.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas · examen</span>
+          <strong class="nota-cifra">8,35</strong>
+          <p class="nota-texto">Preguntar, practicar y conseguirlo.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+        <figure class="opinion opinion-nota" data-cat="notas">
+          <span class="opinion-etiqueta">Matemáticas</span>
+          <strong class="nota-cifra">7,68</strong>
+          <p class="nota-texto">Un resultado que anima a seguir.</p>
+          <figcaption class="nota-pie">Resumen de un mensaje real</figcaption>
+        </figure>
+      </div>
+        <button type="button" class="carrusel-btn prev" aria-label="Anterior" data-prev>‹</button>
+        <button type="button" class="carrusel-btn next" aria-label="Siguiente" data-next>›</button>
+      </div>
+    </div>
+    <div class="opiniones-cta"><a class="cta-btn cta-grande" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a></div>
+    <dialog class="visor" aria-label="Mensaje ampliado">
+      <button type="button" class="visor-cerrar" data-cerrar aria-label="Cerrar">×</button>
+      <img alt="">
+    </dialog>
+  </section>
+
+  <!-- ¿TE SUENA? -->
+  <section class="section suena" aria-labelledby="suena-titulo">
+    <div class="suena-grid">
+      <div>
+        <p class="suena-sobre">¿Te suena?</p>
+        <h2 id="suena-titulo">Si has llegado hasta aquí, seguramente ya <span class="tn">habéis probado de todo</span></h2>
+        <h3 class="suena-sub">Lo que de verdad está pasando</h3>
+        <ul class="suena-lista">
+          <li><span class="suena-x" aria-hidden="true">✕</span><span>Le faltan bases de cursos anteriores que nadie ha detectado.</span></li>
+          <li><span class="suena-x" aria-hidden="true">✕</span><span>Memoriza los pasos, pero no entiende por qué funcionan.</span></li>
+          <li><span class="suena-x" aria-hidden="true">✕</span><span>Ha perdido la confianza y se bloquea antes de intentarlo.</span></li>
+          <li><span class="suena-x" aria-hidden="true">✕</span><span>Se queda con dudas en clase y no se atreve a preguntar.</span></li>
+        </ul>
+        <p class="suena-cierre">Ese es el punto de partida: <strong>desde ahí reconstruimos, a su ritmo.</strong></p>
+      </div>
+      <div class="suena-tarjeta">
+        <h3>Lo que de verdad necesita</h3>
+        <ul class="suena-necesita">
+          <li><span class="suena-ok" aria-hidden="true">✓</span><span>Saber dónde está el problema.</span></li>
+          <li><span class="suena-ok" aria-hidden="true">✓</span><span>Explicaciones que encajen con su forma de pensar.</span></li>
+          <li><span class="suena-ok" aria-hidden="true">✓</span><span>Práctica acompañada hasta que pueda solo.</span></li>
+          <li><span class="suena-ok" aria-hidden="true">✓</span><span>Un método propio que le sirva también fuera de clase.</span></li>
+        </ul>
+        <p class="suena-frase">No se trata de dar más clases, sino de construir la forma de pensar las matemáticas que a tu hij@ todavía le falta.</p>
+        <a class="cta-btn" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+<!-- MÉTODO 360º -->
+  <section class="section metodo360" id="metodo">
+    <div class="m360-panel">
+      <p class="m360-sobre">Así trabajamos</p>
+      <h2 class="section-title">Método <span class="tn">360º</span><span class="metodo-lema">Aprender desde todos los ángulos</span></h2>
+      <p class="m360-intro">Piensa en una casa: por muchas plantas que quieras levantar, si los cimientos tienen huecos, se tambalea. <strong>Primero reforzamos los cimientos.</strong></p>
+      <ul class="m360-ideas">
+        <li class="m360-idea"><h3>Vamos al origen</h3><p>No nos quedamos en el examen de la semana: buscamos dónde dejó de entender y qué base le falta.</p></li>
+        <li class="m360-idea"><h3>A su manera</h3><p>Explicamos de forma que conecte con cómo piensa, no con una explicación genérica para todos.</p></li>
+        <li class="m360-idea"><h3>Con confianza</h3><p>Antes de exigirle más, trabajamos para que vuelva a creer que puede. Cada avance cuenta.</p></li>
+      </ul>
+      <div class="carrusel m360-carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Los cuatro pasos del Método 360º">
+        <div class="carrusel-pista" tabindex="0">
+          <article class="m360-paso">
+            <span class="m360-num" aria-hidden="true">1</span>
+            <p class="m360-fase">Al empezar</p>
+            <h3>Punto de partida</h3>
+            <p>Analizamos qué entiende tu hij@ de verdad, dónde dejó de entender y cuál es el origen.</p>
+            <p class="m360-logro">Sabemos por dónde empezar.</p>
+          </article>
+          <article class="m360-paso">
+            <span class="m360-num" aria-hidden="true">2</span>
+            <p class="m360-fase">Desde la base</p>
+            <h3>Re-construcción</h3>
+            <p>Volvemos a ese punto y reconstruimos las bases con explicaciones adaptadas a su manera de pensar.</p>
+            <p class="m360-logro">Entiende el porqué, sin memorizar.</p>
+          </article>
+          <article class="m360-paso">
+            <span class="m360-num" aria-hidden="true">3</span>
+            <p class="m360-fase">Con práctica</p>
+            <h3>Entrenamiento</h3>
+            <p>Acompañamos la práctica paso a paso hasta que lo hace solo, con autonomía y confianza.</p>
+            <p class="m360-logro">Se atreve a empezar sin bloquearse.</p>
+          </article>
+          <article class="m360-paso">
+            <span class="m360-num" aria-hidden="true">4</span>
+            <p class="m360-fase">Para que dure</p>
+            <h3>Consolidación</h3>
+            <p>Reforzamos lo aprendido para que no se le olvide y se mantenga en el tiempo.</p>
+            <p class="m360-logro">Un método propio, también fuera de clase.</p>
+          </article>
+        </div>
+        <button type="button" class="carrusel-btn prev" aria-label="Anterior" data-prev>‹</button>
+        <button type="button" class="carrusel-btn next" aria-label="Siguiente" data-next>›</button>
+      </div>
+      <div class="m360-pie">
+        <div>
+          <p class="m360-res-titulo">El resultado que buscamos</p>
+          <ul class="m360-res"><li>Seguridad</li><li>Autonomía</li><li>Confianza</li><li>Control</li></ul>
+        </div>
+        <a class="cta-btn cta-grande" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ INCLUYE EL PROGRAMA (contenido indicado por la clienta) -->
+  <section class="section incluye" id="programa" aria-labelledby="incluye-titulo">
+    <div class="incluye-caja">
+      <p class="incluye-sobre">¿Qué incluye nuestro programa?</p>
+      <h2 class="section-title" id="incluye-titulo">Un curso entero acompañando a tu hij@, <span>y también a ti</span></h2>
+      <ul class="incluye-grid">
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/></svg></span><h3>A su ritmo</h3><p>Una o dos clases semanales, según su punto de partida y lo que necesite.</p></li>
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Radar de progreso</h3><p>Seguimiento personalizado de cada alumno e informe trimestral de su avance para las familias.</p></li>
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></span><h3>Rebobina y repasa</h3><p>Las sesiones quedan grabadas para volver a verlas y repasar cuando quiera.</p></li>
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9z"/><path d="M9 13l2 2 4-4"/></svg></span><h3>Retos a su medida</h3><p>Tareas semanales adaptadas a su nivel y a lo que está trabajando.</p></li>
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Modo examen</h3><p>Simulacros en condiciones reales: practica y llega al examen sabiendo lo que le espera.</p></li>
+        <li class="incluye-card"><span class="incluye-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8"/><path d="M8 17l3-4 2 2 1.500-2 1.500 4z"/></svg></span><h3>Mates a la vista</h3><p>Pósters a medida que explican los contenidos de forma visual y clara.</p></li>
       </ul>
     </div>
   </section>
 
-  <div class="cta-mini"><a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a></div>
-
-  <!-- PROBLEMA VS SOLUCIÓN -->
-  <section class="section section-panel">
-    <div class="container">
-      <h2 class="section-title">El problema no es el que parece</h2>
-      <div class="compare-grid">
-        <div class="compare-col problema">
-          <h3>Lo que de verdad está pasando</h3>
-          <ul>
-            <li><span aria-hidden="true">❌</span> Le faltan bases de cursos anteriores que nadie ha detectado.</li>
-            <li><span aria-hidden="true">❌</span> Memoriza procedimientos, pero no entiende por qué funcionan.</li>
-            <li><span aria-hidden="true">❌</span> Ha perdido la confianza y se bloquea antes de intentarlo.</li>
-            <li><span aria-hidden="true">❌</span> No tiene un método propio: depende de que alguien le repita todo.</li>
-          </ul>
-        </div>
-        <div class="compare-col solucion">
-          <h3>Lo que de verdad necesita</h3>
-          <ul>
-            <li><span aria-hidden="true">✅</span> Una valoración real de dónde está el problema, no solo del curso actual.</li>
-            <li><span aria-hidden="true">✅</span> Explicaciones que conectan con su forma de pensar, no una genérica.</li>
-            <li><span aria-hidden="true">✅</span> Práctica acompañada hasta ganar autonomía de verdad.</li>
-            <li><span aria-hidden="true">✅</span> Un método propio que le sirva también cuando no esté en clase.</li>
-          </ul>
-        </div>
+<!-- SOBRE MONTSE -->
+  <section class="section montse" aria-labelledby="montse-titulo">
+    <div class="montse-grid">
+      <div class="montse-cabecera">
+        <p class="montse-sobre">Quién está detrás</p>
+        <h2 id="montse-titulo">Hola, soy <span class="tn">Montse</span></h2>
+      </div>
+      <figure class="montse-foto">
+        <img src="https://i0.wp.com/hazlofacilconmontse.com/wp-content/uploads/2026/04/Subject.png?resize=734%2C1024&amp;ssl=1" alt="Montse, profesora de Matemáticas" loading="lazy" decoding="async">
+        <figcaption class="montse-nombre"><strong>Montse Contreras</strong><span>Profesora especializada en Matemáticas y fundadora de Hazlo Fácil con Montse</span></figcaption>
+      </figure>
+      <div class="montse-texto">
+        <p class="montse-lead">Yo también <span>desconfié de mí misma</span>.</p>
+        <p class="montse-cita">«En 3º de la ESO, una profesora que solo aceptaba su método me hizo creer que el problema era yo. Me suspendió el curso entero y, con él, me quitó la confianza en mí misma y en mis capacidades.</p>
+        <p class="montse-cita">Tras aquello me prometí que nunca más habría nadie que me hiciera volver a pensar lo mismo.»</p>
+        <p class="montse-moraleja">Hoy, como profesora, no permito que nadie les quite la confianza a mis alumnos ni les haga dudar de su capacidad. <span>Tu hij@ SÍ VALE para las mates.</span></p>
+        <a class="cta-btn cta-grande" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
-  <!-- TRANSICIÓN + CTA -->
-  <section class="transicion">
-    <p>No se trata de dar más clases. Se trata de construir, paso a paso, la forma de pensar las matemáticas que a tu hij@ todavía le falta.</p>
-    <a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a>
-  </section>
-
-  <!-- MÉTODO 360º -->
-  <section class="section" id="metodo">
-    <div class="container">
-      <h2 class="section-title">El Método 360º: aprender desde todos los ángulos</h2>
-      <p class="section-subtitle">No se trata solo de hacer ejercicios, sino de entender cómo y por qué se hacen.</p>
-      <div class="carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Método 360º">
-        <div class="carrusel-pista" tabindex="0">
-        <div class="metodo-card"><div class="metodo-num" aria-hidden="true">🔍</div><h3>1. Valoración</h3><p>Analizamos qué entiende tu hij@ de verdad, dónde está la dificultad y cuál es su origen.</p></div>
-        <div class="metodo-card"><div class="metodo-num" aria-hidden="true">🧱</div><h3>2. Construcción</h3><p>Explicamos el contenido de forma clara y estructurada, adaptada a su manera de pensar.</p></div>
-        <div class="metodo-card"><div class="metodo-num" aria-hidden="true">💪</div><h3>3. Entrenamiento</h3><p>Acompañamos la práctica paso a paso hasta que gane autonomía y confianza.</p></div>
-        <div class="metodo-card"><div class="metodo-num" aria-hidden="true">🎯</div><h3>4. Consolidación</h3><p>Reforzamos lo aprendido y nos aseguramos de que el conocimiento se mantenga en el tiempo.</p></div>
-      </div>
-        <button type="button" class="carrusel-btn prev" aria-label="Anterior" data-prev>‹</button>
-        <button type="button" class="carrusel-btn next" aria-label="Siguiente" data-next>›</button>
-      </div>
-      <p class="metodo-resultado">SEGURIDAD · AUTONOMÍA · CONFIANZA · CONTROL</p>
-    </div>
-  </section>
-
-  <div class="cta-mini"><a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a></div>
-
-  <!-- ASÍ ES COMO EMPEZAMOS -->
-  <section class="section section-panel">
-    <div class="container">
-      <h2 class="section-title">Así es como empezamos</h2>
-      <span class="badge-confianza">Sin coste y sin compromiso</span>
-      <ol class="pasos-grid">
-        <li class="paso-card"><div class="paso-num" aria-hidden="true">1</div><h3>Haz el test</h3><p>Unas preguntas rápidas para entender la situación de tu hij@ (menos de 2 minutos).</p></li>
-        <li class="paso-card"><div class="paso-num" aria-hidden="true">2</div><h3>Mira el vídeo de Montse</h3><p>Se presenta y te explica cómo trabaja, en solo 3 minutos.</p></li>
-        <li class="paso-card"><div class="paso-num" aria-hidden="true">3</div><h3>Reserva tu llamada</h3><p>Elige el día y la hora que mejor te venga en el calendario.</p></li>
-        <li class="paso-card"><div class="paso-num" aria-hidden="true">4</div><h3>Hablamos sin compromiso</h3><p>Resolvemos tus dudas y vemos juntos si encajamos.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- SOBRE MONTSE -->
-  <section class="section">
-    <div class="container">
-      <div class="sobre-montse">
-        <img class="sobre-montse-foto" src="https://i0.wp.com/hazlofacilconmontse.com/wp-content/uploads/2026/04/Subject.png?resize=734%2C1024&amp;ssl=1" alt="Montse, profesora de Matemáticas de ESO" width="180" height="180" loading="lazy" decoding="async">
-        <div class="sobre-montse-texto">
-          <h2>Soy <strong>Montse</strong>…</h2>
-          <div class="sobre-montse-check"><span aria-hidden="true">✅</span> <span>Profesora especializada en Matemáticas de ESO.</span></div>
-          <div class="sobre-montse-check"><span aria-hidden="true">✅</span> <span>Ayudo a alumnos/as de ESO a recuperar la confianza y entender de verdad lo que estudian.</span></div>
-          <div class="sobre-montse-check"><span aria-hidden="true">✅</span> <span>Trabajo con alumnos/as que se bloquean o arrastran bases poco firmes.</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="cta-mini"><a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a></div>
-
-  <!-- TESTIMONIOS -->
-  <section class="section section-panel" id="testimonios">
-    <div class="container">
-      <h2 class="section-title">¿Todavía dudando? Lee lo que dicen las familias</h2>
-      <div class="carrusel" data-carrusel role="region" aria-roledescription="carrusel" aria-label="Testimonios de familias">
-        <div class="carrusel-pista" tabindex="0">
-        <!-- Testimonios reales de familias (solo ESO). -->
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«Una profesora excepcional, muy paciente y dedicada. Ha logrado que mi hija no solo entienda las matemáticas, sino que también las disfrute. Su manera de enseñar es clara, y se adapta muy bien a las necesidades de mi hija. Maravillosa.»</p></blockquote><figcaption><span class="testi-autor">Rosa María</span><span class="testi-curso">3º ESO</span></figcaption></figure>
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«Montse ha sido una gran ayuda para mis hijos. Desde que empezó a darles clases, hemos notado una gran mejoría, no solo en sus calificaciones, sino también en su confianza y ganas de aprender. Es una persona muy paciente, explica de manera clara y siempre se adapta al ritmo de cada niño.»</p></blockquote><figcaption><span class="testi-autor">Gema</span><span class="testi-curso">3º ESO</span></figcaption></figure>
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«Es muy proactiva, explica fenomenal, se prepara mucho las clases, es empática y se ha ganado la confianza de mi hija. Una profesional como pocas he conocido. Ojalá los profesores del colegio fueran como ella.»</p></blockquote><figcaption><span class="testi-autor">Olga</span><span class="testi-curso">2º ESO</span></figcaption></figure>
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«Destaco su disponibilidad, preparación de las clases y todos los ejercicios/problemas que facilita a mi hija para su trabajo. Las explicaciones están siendo muy bien entendidas por mi hija y comenzamos a ver resultados.»</p></blockquote><figcaption><span class="testi-autor">Isabel</span><span class="testi-curso">2º ESO</span></figcaption></figure>
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«Mi hija está muy contenta con ella, hemos notado un gran cambio en su actitud con respecto a las asignaturas y más ganas y empeño a la hora de ponerse con los deberes.»</p></blockquote><figcaption><span class="testi-autor">Manuel</span><span class="testi-curso">1º ESO</span></figcaption></figure>
-        <figure class="testi-card"><div class="testi-stars" role="img" aria-label="5 de 5 estrellas">★★★★★</div><blockquote><p>«He tenido la suerte de conocerla y confiarle las clases particulares de mis dos hijos. Persona muy profesional integra, amable, puntual y muy dedicada a la enseñanza.»</p></blockquote><figcaption><span class="testi-autor">Lucía</span><span class="testi-curso">4º ESO</span></figcaption></figure>
-      </div>
-        <button type="button" class="carrusel-btn prev" aria-label="Anterior" data-prev>‹</button>
-        <button type="button" class="carrusel-btn next" aria-label="Siguiente" data-next>›</button>
-      </div>
+  <!-- COMPARATIVA -->
+  <section class="section compara" aria-labelledby="compara-titulo">
+    <div class="compara-caja">
+      <p class="compara-sobre">La diferencia</p>
+      <h2 class="section-title" id="compara-titulo">De la frustración a la <span>comprensión</span></h2>
+      <ul class="cambios">
+        <li class="cambio"><p class="cambio-antes"><small>En una academia</small>Se repasa solo para el próximo examen</p><span class="cambio-flecha" aria-hidden="true">→</span><p class="cambio-despues"><small>Con Montse</small>Que entienda de verdad, desde la base</p></li>
+        <li class="cambio"><p class="cambio-antes"><small>En una academia</small>La misma explicación para todo el grupo</p><span class="cambio-flecha" aria-hidden="true">→</span><p class="cambio-despues"><small>Con Montse</small>Que se lo expliquen a su manera</p></li>
+        <li class="cambio"><p class="cambio-antes"><small>En una academia</small>El aprobado es el único objetivo</p><span class="cambio-flecha" aria-hidden="true">→</span><p class="cambio-despues"><small>Con Montse</small>Que vuelva a confiar en sí mism@</p></li>
+        <li class="cambio"><p class="cambio-antes"><small>En una academia</small>Las dudas se quedan sin resolver</p><span class="cambio-flecha" aria-hidden="true">→</span><p class="cambio-despues"><small>Con Montse</small>Que pueda preguntar y repasar sin agobios</p></li>
+        <li class="cambio"><p class="cambio-antes"><small>En una academia</small>La familia se entera cuando llegan las notas</p><span class="cambio-flecha" aria-hidden="true">→</span><p class="cambio-despues"><small>Con Montse</small>Saber cómo va, sin estar detrás cada tarde</p></li>
+      </ul>
+      <p class="compara-cierre">Y poco a poco, con cariño y constancia, vuelve a creer en sí mism@.<br><strong>Y las notas empiezan a acompañar.</strong> <span aria-hidden="true">🧡</span></p>
+      <div style="text-align:center;margin-top:1.75rem"><a class="cta-btn cta-grande" href="https://cal.com/hazlo-facil-con-montse-80qq5f/45min">Quiero mi llamada gratuita <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
   <!-- CTA FINAL -->
-  <section class="cta-final">
-    <span class="eyebrow">Último paso</span>
-    <h2>Reserva tu llamada y descubre si encajamos</h2>
-    <p>Te damos una respuesta honesta sobre si podemos ayudar a tu hij@ — incluida la posibilidad de que no seamos la opción adecuada. Sin letra pequeña, sin presión.</p>
-    <a class="cta-btn" href="#cuestionario">Haz el test y reserva tu llamada</a>
-    <p class="cta-final-note">Tus datos son solo para contactarte. Sin spam.</p>
+  <!-- PREGUNTAS DE LAS FAMILIAS -->
+  <section class="section preguntas" id="preguntas" aria-labelledby="preguntas-titulo">
+    <p class="incluye-sobre">Preguntas frecuentes</p>
+    <h2 class="section-title" id="preguntas-titulo">Lo que las familias <span>nos preguntan</span></h2>
+    <div class="preguntas-lista">
+      <details name="faq"><summary>¿Las clases son individuales?</summary><p>Sí, siempre son individuales, con una profesora especializada en Matemáticas.</p></details>
+      <details name="faq"><summary>¿Cuál es el precio del programa?</summary><p>Te lo explicamos en la llamada gratuita, sin compromiso, cuando conozcamos su situación.</p></details>
+      <details name="faq"><summary>¿En qué horario son las clases?</summary><p>De lunes a viernes, entre las 15:00 y las 21:30.</p></details>
+      <details name="faq"><summary>¿Cuánto tiempo hay que dedicarle a la asignatura cada semana?</summary><p>Una o dos sesiones semanales de 60 minutos, según su punto de partida, y unas tareas adaptadas a lo que está trabajando.</p></details>
+      <details name="faq"><summary>¿Qué vais a hacer distinto a un repaso de toda la vida?</summary><p>No nos quedamos en el próximo examen: con el Método 360º buscamos dónde dejó de entender y reconstruimos las bases. Seguimos el temario de su colegio, centrándonos siempre en reconstruir esas lagunas.</p></details>
+      <details name="faq"><summary>Ya hemos probado de todo, ¿por qué esta vez sería diferente?</summary><p>Porque antes de dar más clases averiguamos qué le está frenando, y trabajamos desde ahí, a su manera y a su ritmo.</p></details>
+      <details name="faq"><summary>¿Y si llega sin ganas o pensando que no vale?</summary><p>Es muy habitual. Antes de exigirle más, trabajamos para que vuelva a creer que puede, celebrando cada avance.</p></details>
+    </div>
   </section>
+
+  <section class="cta-final">
+    <h2>Tu hij@ puede con las mates: <span class="tn">vamos a demostrárselo juntos</span> <span class="cierre-emoji" aria-hidden="true">🚀</span></h2>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap">
+  </section>
+<!-- FORMULARIO DE LLAMADA GRATUITA -->
+  <dialog class="llamada" id="llamada" aria-labelledby="llamada-titulo">
+    <form id="llamadaForm" novalidate>
+      <button type="button" class="llamada-cerrar" data-cerrar aria-label="Cerrar">×</button>
+      <p class="llamada-sobre">Llamada gratuita</p>
+      <h2 id="llamada-titulo">Cuéntame sobre <span>tu hij@</span></h2>
+      <label class="llamada-campo"><span>Nombre completo</span><input type="text" name="nombre" autocomplete="name" required></label>
+      <label class="llamada-campo"><span>Teléfono</span><input type="tel" name="telefono" autocomplete="tel" required></label>
+      <label class="llamada-campo"><span>Correo electrónico</span><input type="email" name="email" autocomplete="email" required></label>
+      <label class="llamada-campo"><span>Curso de tu hij@</span><select name="curso" required><option value="">Elige el curso</option><option>1º de la ESO</option><option>2º de la ESO</option><option>3º de la ESO</option><option>4º de la ESO</option><option>1º de Bachillerato</option></select></label>
+      <label class="llamada-campo"><span>¿Qué le está ocurriendo con las mates?</span><textarea name="descripcion" rows="4" required></textarea></label>
+      <label class="llamada-check"><input type="checkbox" name="privacidad" required><span>He leído y acepto la <a href="legal/politica-de-privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span></label>
+      <input type="text" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="llamada-error" role="alert" hidden></p>
+      <button type="submit" class="llamada-enviar">Elegir día y hora</button>
+    </form>
+  </dialog>
+
 </main>
 
 <footer>
-  <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/01/5D9EDF58-0F0E-4C06-9C6A-8E1BF7234CE0-2-e1774560415568-1024x240.png" alt="Hazlo Fácil con Montse" width="299" height="70" loading="lazy" decoding="async">
+  <img src="https://hazlofacilconmontse.com/wp-content/uploads/2026/01/5D9EDF58-0F0E-4C06-9C6A-8E1BF7234CE0-2-e1774560415568-1536x360.png" alt="Hazlo Fácil con Montse" loading="lazy" decoding="async">
   <div class="footer-cols">
     <nav class="footer-col" aria-label="Páginas">
       <h2>Páginas</h2>
-      <a href="#">Inicio</a><a href="#metodo">Método 360º</a><a href="#testimonios">Testimonios</a>
+      <a href="#">Inicio</a><a href="#metodo">Método 360º</a><a href="#opiniones">Testimonios</a>
     </nav>
     <div class="footer-col">
       <h2>Horario</h2>
@@ -301,16 +681,16 @@
       <h2>Contáctame</h2>
       <div class="footer-social">
         <!-- TODO CONFIG: WhatsApp (formato internacional sin +, ej. 34680813190) e Instagram — vienen del mockup, confirmar que son correctos -->
-        <a href="https://wa.me/34680813190" target="_blank" rel="noopener" aria-label="WA: WhatsApp (se abre en una pestaña nueva)" style="background:#1B7F3F;">WA</a>
-        <a href="https://instagram.com/hazlofacilcon_montse" target="_blank" rel="noopener" aria-label="IG: Instagram (se abre en una pestaña nueva)" style="background:#C2185B;">IG</a>
+        <a href="https://wa.me/34680813190" target="_blank" rel="noopener" aria-label="WhatsApp (se abre en una pestaña nueva)">WhatsApp</a>
+        <a href="https://instagram.com/hazlofacilcon_montse" target="_blank" rel="noopener" aria-label="Instagram (se abre en una pestaña nueva)">Instagram</a>
       </div>
     </div>
   </div>
   <!-- Legales: enlazan a las páginas de la web actual. TODO CONFIG: revisar que sus textos encajan con esta landing o alojar copias propias -->
-  <p class="footer-legal"><a href="legal/aviso-legal.html">Aviso legal</a> · <a href="legal/politica-de-privacidad.html">Política de privacidad</a> · <a href="legal/politica-de-cookies.html">Política de cookies</a> · <a href="legal/terminos-y-condiciones.html">Términos y condiciones</a></p>
+  <p class="footer-legal"><a href="legal/aviso-legal.html">Aviso legal</a> · <a href="legal/politica-de-privacidad.html">Política de privacidad</a> · <a href="legal/politica-de-cookies.html">Política de cookies</a></p>
   <p class="footer-copy">© 2026 Hazlo Fácil con Montse · Todos los derechos reservados</p>
 </footer>
 
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/main.js?v=164" defer></script>
 </body>
 </html>
